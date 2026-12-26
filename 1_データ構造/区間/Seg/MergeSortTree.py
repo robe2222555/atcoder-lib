@@ -1,4 +1,4 @@
-# https://github.com/robe2222555/atcoder-lib/blob/main/1_データ構造/区間/MergeSortTree.py
+# https://github.com/robe2222555/atcoder-lib/blob/main/1_データ構造/区間/Seg/MergeSortTree.py
 # verified by ABC339G
 # 以下の実装は x 以下の総和を求めるver
 

@@ -24,8 +24,8 @@ def re_rooting(G, N, root=1):
 	# setting
 	unit = (-1, -1)		# (distance, index)
 	merge = lambda a, b: a if a>b else b
-	adj_bu = lambda a_c, c: (a_c[0]+1, a_c[1])
-	adj_td = lambda a_p, p: (a_p[0]+1, a_p[1])
+	adj_bu = lambda a_c, c: (a_c[0]+1, a_c[1])	# c -> par[c] への伝搬
+	adj_td = lambda a_p, p: (a_p[0]+1, a_p[1])	# par[p] -> p への伝搬
 
 	# bottom up
 	dp_bu = [unit for i in range(N+1)]

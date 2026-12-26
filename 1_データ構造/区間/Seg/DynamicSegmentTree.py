@@ -1,4 +1,4 @@
-# https://github.com/robe2222555/atcoder-lib/blob/main/1_データ構造/区間/DynamicSegmentTree.py
+# https://github.com/robe2222555/atcoder-lib/blob/main/1_データ構造/区間/Seg/DynamicSegmentTree.py
 
 class Node:
 	__slots__ = ('left', 'right', 'val')
